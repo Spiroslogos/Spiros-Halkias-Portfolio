@@ -203,6 +203,12 @@ p{
     width: 400px;
     height: auto;
 }
+.Resize4-img{
+    display: inline-block;
+    width: 700px;
+    height: auto;
+    margin: 0px 40px 0px 0px;
+}
 .Climbing_Text-p{
     display: inline-block;
 }
