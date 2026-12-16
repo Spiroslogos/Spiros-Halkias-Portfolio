@@ -1,5 +1,30 @@
 const courses = [
     {
+    name:'Chemical Thermodynamics 3322',
+    obtain:'Northeastern University',
+    value:'Chemical Engineering Curriculum'
+    },
+    {
+    name:'Transport Processes 2 3312',
+    obtain:'Northeastern University',
+    value:'Chemical Engineering Curriculum'
+    },
+    {
+    name:'Chemical Engineering Laboratory 3305',
+    obtain:'Northeastern University',
+    value:'Chemical Engineering Curriculum'
+    },
+    {
+    name:'Recitation for Chemical Engineering Laboratory 3306',
+    obtain:'Northeastern University',
+    value:'Chemical Engineering Curriculum'
+    },
+    {
+    name:'Advanced Writing in the Technical Professions 3302',
+    obtain:'Northeastern University',
+    value:'Chemical Engineering Curriculum'
+    },
+    {
     name:'Carbon-Capture, Utilization and Storage 5692',
     obtain:'Northeastern University',
     value:'Chemical Engineering Curriculum'
